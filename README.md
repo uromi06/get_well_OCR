@@ -8,6 +8,8 @@
 
 **Healthcare Hackathon Bayern 2026 · Challenge #3 "From paper to PC"**
 
+Challenge by [TUM Venture Labs Healthcare](https://www.tum-venture-labs.de/) & [Klinikum rechts der Isar](https://www.mri.tum.de/) · Challenge owner: [@jtriebelhorn](https://github.com/jtriebelhorn)
+
 ![Python](https://img.shields.io/badge/Python-3.12-0F5E7A?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-0F5E7A?logo=streamlit&logoColor=white)
 ![OCR](https://img.shields.io/badge/OCR-Tesseract%20%7C%20Mistral%20OCR%20%7C%20Azure%20DI-0F5E7A)
@@ -196,6 +198,12 @@ Six people, one weekend, one bag of paper.
 | ☁️ | **Hoang** · [@hoangStud13](https://github.com/hoangStud13) | AWS deployment, hosting and the phone app UI |
 | 🔐 | **Lennart** · [@KTV02](https://github.com/KTV02) | Launcher, login, Mistral integration, tunneling, deployment and testing |
 | 🎤 | **Peter** · [@PedroLemonade](https://github.com/PedroLemonade) | Pitch, slides and iOS app prototype |
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Get Well OCR team
+
+> ⚠️ **Hackathon prototype, not a medical device.** Built in 48 hours with fictional data only. Not validated for clinical use. The challenge owners did not review or endorse this code.
 
 <div align="center">
 <sub>Made with ☕ at the Healthcare Hackathon Bayern 2026, Munich</sub>
